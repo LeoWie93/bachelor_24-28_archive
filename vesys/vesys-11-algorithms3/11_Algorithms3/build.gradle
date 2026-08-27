@@ -1,0 +1,28 @@
+plugins {
+  id 'java'
+}
+
+repositories {
+  mavenCentral()
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+  options.encoding = 'UTF-8'
+}
+
+dependencies {
+    implementation 'org.apache.pekko:pekko-cluster-typed_3:1.5.0'
+    // depends on
+    //   'org.apache.pekko:pekko-actor-typed_3:1.5.0'
+    //   'org.apache.pekko:pekko-actor_3:1.5.0'
+    //   'org.apache.pekko:pekko-cluster_3:1.5.0'
+    //   'org.apache.pekko:pekko-remote_3:1.5.0'
+    //   'org.apache.pekko:pekko-coordination_3:1.5.0'
+
+    implementation 'org.slf4j:slf4j-simple:2.0.17'
+}

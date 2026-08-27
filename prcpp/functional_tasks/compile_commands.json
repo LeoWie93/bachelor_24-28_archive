@@ -1,0 +1,28 @@
+[
+ {
+  "directory": "/home/lwi/fhnw/prcpp/functional_tasks",
+  "arguments": [
+   "clang++",
+   "-std=c++23",
+   "-Wall",
+   "-c",
+   "aufgabe1.cpp",
+   "-o",
+   "build/aufgabe1.o"
+  ],
+  "file": "aufgabe1.cpp"
+ },
+ {
+  "directory": "/home/lwi/fhnw/prcpp/functional_tasks",
+  "arguments": [
+   "clang++",
+   "-std=c++23",
+   "-Wall",
+   "-c",
+   "aufgabe2.cpp",
+   "-o",
+   "build/aufgabe2.o"
+  ],
+  "file": "aufgabe2.cpp"
+ }
+]

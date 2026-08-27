@@ -1,0 +1,23 @@
+{
+	"name": "ghc",
+	"build": {
+		"dockerfile": "Dockerfile",
+		"args": {
+			"HASKELL_VERSION": "9.6.7"
+		}
+	},
+	"forwardPorts": [3000],
+	"portsAttributes": {
+		"3000": {
+			"label": "Helium",
+			"onAutoForward": "notify"
+		}
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"haskell.haskell"
+			]
+		}
+	}
+}  

@@ -1,0 +1,47 @@
+plugins {
+  id 'java'
+  id 'org.openjfx.javafxplugin' version '0.1.0'
+//  id 'com.diffplug.swt.nativedeps' version '3.44.0'
+}
+
+repositories {
+  mavenCentral()
+}
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_21
+  targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+  options.encoding = 'UTF-8'
+}
+
+javafx {
+  version = "19"
+  modules = ['javafx.swing', 'javafx.controls', 'javafx.graphics', 'javafx.base']
+}
+
+// def os = org.gradle.internal.os.OperatingSystem.current()
+OperatingSystem os = org.gradle.nativeplatform.platform.internal.DefaultNativePlatform.currentOperatingSystem;
+Architecture arch = org.gradle.nativeplatform.platform.internal.DefaultNativePlatform.currentArchitecture;
+def os_swt
+def arch_swt = arch.getName()
+if (os.isWindows()) {
+    os_swt = 'win32-win32'
+} else if (os.isLinux()) {
+    os_swt = 'gtk-linux'
+} else if (os.isMacOsX()) {
+    os_swt = 'cocoa-macosx'
+}
+println("using: libs/swt-4.37-${os_swt}-${arch_swt}.jar")
+
+dependencies {
+  implementation files("libs/swt-4.37-${os_swt}-${arch_swt}.jar")
+
+//  implementation "org.eclipse.platform:org.eclipse.swt.${os_swt}.${arch_swt}:3.124.200"
+}
+
+dependencies {
+    implementation 'org.springframework:spring-context:7.0.1'
+}

@@ -1,0 +1,47 @@
+cabal-version: 3.0
+name:          helium
+version:       0.1.0.0
+author:        Daniel Kröni
+maintainer:    daniel.kroeni@fhnw.ch
+build-type:    Simple
+
+common common-properties
+  default-language: Haskell2010
+  build-depends:
+    , base          >=4.18
+    , directory
+    , scotty        ==0.22
+    , text
+    , transformers
+    , wai-extra
+    , wai-middleware-static
+
+  ghc-options:      -Wall
+
+library
+  import:          common-properties
+  exposed-modules:
+    He.Html
+    He.Web
+    He.Template
+    He.IdeasIO
+
+  build-depends:
+  hs-source-dirs:  lib
+
+executable helium
+  import:         common-properties
+  main-is:        Main.hs
+  build-depends:  helium
+  hs-source-dirs: app
+  ghc-options:    -threaded -rtsopts
+
+test-suite test
+  import:         common-properties
+  type:           exitcode-stdio-1.0
+  hs-source-dirs: test
+  main-is:        HeliumTest.hs
+  build-depends:
+    , helium
+    , tasty        >=1.3
+    , tasty-hunit

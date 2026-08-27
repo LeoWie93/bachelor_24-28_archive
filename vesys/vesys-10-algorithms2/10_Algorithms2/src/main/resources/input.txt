@@ -1,0 +1,139 @@
+put Aeberhard Jessica
+put Amhof Raphael
+put Bähler Fabian
+put Balz Michelle
+put Barra Manuel
+put Berger Louana
+put Bida Danylo
+put Bilgili Erhan
+put Castro Martin
+put Christ Florian
+put Cikaqi Fatlum
+put Ferraina Giulia
+put Fritschi Tobias
+put Furer Juri
+put Galambos Michael
+put Gosteli Raphael
+put Hamel Jérémie
+put Havarneanu-Bica Patrick
+put Heid Patrick
+put Henz Janik
+put Hillhouse Ryan
+put Hofmann Yanik
+put Hoti Loris
+put Huynh Andy
+put Indrakumaran Athavan
+put Isler Jenia
+put Jehle Fabian
+put Jundt Lars
+put Karakuyu Rojda-Baran
+put Kühni Nicole
+put Leuzinger Benjamin
+put Lopez Jorge
+put Marin Joanna
+put Miller Adrian
+put Morenzoni Diego
+put Obertanner Lina
+put Pennock Isaac
+put Pirri Giuseppe
+put Policke Noah
+put Pujagic Ivo
+put Regli Sandro
+put Rindlisbacher Nick
+put Ritter Tom
+put Schenker Melvin
+put Schläpfer Jonas
+put Schmid Deryl
+put Schmidlin Nicole
+put Schulle Robin
+put Senthilrajan Aswin
+put Shultis James
+put Spuhler Raphael
+put Strähl Alexis
+put Tulgar Baris
+put Varela Diego
+put Vodopivec Roni
+put Wälchli Florian
+put Walter Tim
+put Weber Youri
+put Wiedemeier Leonardo
+put Woodtli Ben
+put Wüthrich Matthias
+put Yates Nicolas
+put Zmahar Klemen
+
+get Aeberhard
+get Amhof
+get Bähler
+get Balz
+get Barra
+get Berger
+get Bida
+get Bilgili
+get Castro
+get Christ
+get Cikaqi
+get Ferraina
+get Fritschi
+get Furer
+get Galambos
+get Gosteli
+get Hamel
+get Havarneanu-Bica
+get Heid
+get Henz
+get Hillhouse
+get Hofmann
+get Hoti
+get Huynh
+get Indrakumaran
+get Isler
+get Jehle
+get Jundt
+get Karakuyu
+get Kühni
+get Leuzinger
+get Lopez
+get Marin
+get Miller
+get Morenzoni
+get Obertanner
+get Pennock
+get Pirri
+get Policke
+get Pujagic
+get Regli
+get Rindlisbacher
+get Ritter
+get Schenker
+get Schläpfer
+get Schmid
+get Schmidlin
+get Schulle
+get Senthilrajan
+get Shultis
+get Spuhler
+get Strähl
+get Tulgar
+get Varela
+get Vodopivec
+get Wälchli
+get Walter
+get Weber
+get Wiedemeier
+get Woodtli
+get Wüthrich
+get Yates
+get Zmahar
+
+
+add
+add
+add
+add
+add
+add
+add
+add
+add
+add

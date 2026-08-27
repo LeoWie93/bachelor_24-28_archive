@@ -1,0 +1,10 @@
+# Only works in IntelliJ
+######################## 
+WEBSOCKET ws://localhost:2222/websockets/echo
+
+Send when the WebSocket connection is opened
+=== wait-for-server
+Wait for the server message and send the current message as response
+===
+Send after previous message without waiting for the server message
+###

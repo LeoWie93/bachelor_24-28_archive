@@ -1,0 +1,22 @@
+[
+ {
+  "directory": "/home/lwi/fhnw/prcpp/test",
+  "arguments": [
+   "clang++",
+   "-std=c++23",
+   "-Wall",
+   "-Weffc++",
+   "-Wextra",
+   "-Wconversion",
+   "-Wsign-conversion",
+   "-Werror",
+   "-pedantic-errors",
+   "-I.",
+   "-c",
+   "main.cpp",
+   "-o",
+   "build/main.o"
+  ],
+  "file": "main.cpp"
+ }
+]

@@ -1,0 +1,50 @@
+plugins {
+  id 'java'
+  id 'application'
+  id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+repositories {
+  mavenCentral()
+  flatDir { dirs 'lib' }
+  maven {
+    url = 'https://repo.akka.io/YMinFakAt8FhTzo9RTfsYuy03bHIehTA0u19pbZOlwYc24AZ/secure'
+  }
+}
+
+application {
+  mainClass = providers.gradleProperty("mainClass")
+    .orElse("bank.BankLauncher")
+    .get()
+}
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_21
+  targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+  options.encoding = 'UTF-8'
+}
+
+javafx {
+  version = "21.0.10"
+  modules = [ 'javafx.controls', 'javafx.graphics', 'javafx.base' ]
+}
+
+dependencies {
+  implementation ':bank-core:'
+  implementation 'org.json:json:20251224'
+  implementation 'com.typesafe.akka:akka-cluster-typed_3:2.10.17'
+  testImplementation 'org.junit.jupiter:junit-jupiter-api:6.0.3'
+  testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:6.0.3'
+  testRuntimeOnly  'org.junit.platform:junit-platform-launcher:6.0.3'
+}
+
+tasks.named('test') {
+  useJUnitPlatform()
+}
+
+tasks.named("run") {
+  notCompatibleWithConfigurationCache("JavaFX/run classpath uses SourceSets at execution time")
+}

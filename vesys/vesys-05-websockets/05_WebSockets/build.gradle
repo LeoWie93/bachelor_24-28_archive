@@ -1,0 +1,21 @@
+plugins {
+  id 'java'
+}
+
+repositories {
+  mavenCentral()
+}
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_21
+  targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+  options.encoding = 'UTF-8'
+}
+
+dependencies {
+  implementation 'org.glassfish.tyrus:tyrus-client:2.2.2'
+  implementation 'org.glassfish.tyrus:tyrus-container-grizzly-server:2.2.2'
+}

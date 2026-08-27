@@ -1,0 +1,25 @@
+package ch.fhnw.ds.akka.chat;
+
+import akka.actor.ActorRef;
+import akka.actor.ActorSelection;
+import akka.actor.ActorSystem;
+
+import com.typesafe.config.Config;
+import com.typesafe.config.ConfigFactory;
+
+public class UnknownSender {
+
+    public static void main(String[] args) throws Exception {
+        Config config = ConfigFactory
+                .parseString("akka.remote.artery.canonical.port=0")
+                .withFallback(ConfigFactory.load().getConfig("ChatConfig"));
+        ActorSystem as = ActorSystem.create("ChatApplication", config);
+
+        ActorSelection b = as.actorSelection("akka://ChatApplication@127.0.0.1:2552/user/ChatServer");
+        b.tell(new TextMessage("Unknown", "Hello"), ActorRef.noSender());
+
+        System.in.read();
+        as.terminate();
+    }
+
+}

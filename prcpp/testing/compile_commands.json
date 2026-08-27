@@ -1,0 +1,15 @@
+[
+    {
+        "directory": "/home/lwi/fhnw/prcpp/testing",
+        "arguments": [
+            "clang++",
+            "-std=c++23",
+            "-Wall",
+            "-c",
+            "main.cpp",
+            "-o",
+            "build/main.o"
+        ],
+        "file": "main.cpp"
+    }
+]

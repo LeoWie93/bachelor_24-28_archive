@@ -1,0 +1,32 @@
+plugins {
+  id 'java'
+}
+
+repositories {
+  mavenCentral()
+  maven {
+    url = 'https://repo.akka.io/YMinFakAt8FhTzo9RTfsYuy03bHIehTA0u19pbZOlwYc24AZ/secure'
+  }
+}
+
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+  options.encoding = 'UTF-8'
+}
+
+dependencies {
+    implementation 'com.typesafe.akka:akka-cluster-typed_3:2.10.17'
+    // depends on
+    //   'com.typesafe.akka:akka-actor-typed_3:2.10.17'
+    //   'com.typesafe.akka:akka-actor_3:2.10.17'
+    //   'com.typesafe.akka:akka-cluster_3:2.10.17'
+    //   'com.typesafe.akka:akka-remote_3:2.10.17'
+
+    implementation 'org.slf4j:slf4j-api:2.0.17'
+    implementation 'org.slf4j:slf4j-simple:2.0.17'
+}

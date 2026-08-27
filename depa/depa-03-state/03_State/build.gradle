@@ -1,0 +1,22 @@
+plugins {
+  id 'java'
+  id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+repositories {
+  mavenCentral()
+}
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_21
+  targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.withType(JavaCompile).configureEach {
+  options.encoding = 'UTF-8'
+}
+
+javafx {
+  version = "21.0.8"
+  modules = ['javafx.swing', 'javafx.controls', 'javafx.graphics', 'javafx.base']
+}
